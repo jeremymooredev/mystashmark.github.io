@@ -88,7 +88,6 @@ Required permissions (defined in `manifest.json`):
 - `activeTab` - Access current tab for content extraction
 - `scripting` - Inject content script for extraction
 - `https://api.github.com/*` - GitHub API
-- `https://github.com/*` - GitHub OAuth
 - `https://gitlab.com/*` - GitLab API
 
 ## Pro Tier Features (Licensing)

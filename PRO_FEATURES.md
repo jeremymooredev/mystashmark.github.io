@@ -154,7 +154,7 @@ Yes! Each repository can use a different Git provider. One repository can be Git
 
 **Is my data secure?**
 
-Absolutely. Your articles are stored in your own Git repositories. We never have access to your data. Your Personal Access Token is stored only in your browser, never on our servers.
+Your articles are stored in your own Git repositories. Saved article content is sent directly to the GitHub/GitLab repository you configure. Your Personal Access Token is stored in your browser and is used only for Git provider API requests. License keys are sent to Lemon Squeezy for Pro activation and validation.
 
 **How do I backup my Pro license key?**
 

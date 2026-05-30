@@ -193,14 +193,18 @@ The extension requires these permissions:
 - `storage` - Store configuration and pending articles
 - `activeTab` - Access current tab to extract content
 - `scripting` - Inject content script for article extraction
+- `alarms` - Retry queued saves periodically
 - `https://api.github.com/*` - GitHub API access
-- `https://github.com/*` - GitHub OAuth (if needed)
 - `https://gitlab.com/*` - GitLab API access
+- `https://*.gitlab.com/*` - GitLab subdomain API access
+- `https://api.lemonsqueezy.com/*` - Pro license activation and validation
 
 ## Privacy
 
 - Your Personal Access Token is stored locally in your browser
-- No data is sent to any server except GitHub/GitLab
+- Saved article content is sent directly to the GitHub/GitLab repository you configure
+- License keys are sent to Lemon Squeezy when you activate, validate, or deactivate Pro
+- The extension does not include Google Analytics or telemetry
 - All article content is extracted locally
 - Your reading list stays in your own repository
 
