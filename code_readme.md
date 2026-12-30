@@ -224,8 +224,8 @@ Go to the extension settings and enter your repository details and token.
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
+My Stash Mark is not open source. Use of the extension is covered by the [Terms](https://mystashmark.com/terms.html).
 
-## Contributing
+## Feedback
 
-Contributions are welcome! Please open an issue or submit a pull request.
+Bug reports and feature requests are welcome. Please open an issue.

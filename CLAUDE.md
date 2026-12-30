@@ -171,4 +171,4 @@ When updating documentation, keep these separate:
 - Main website: `mystashmark.com`
 - Extension source: Separate repository (not this one)
 - Issue tracking: Use GitHub issues in this repository
-- License: MIT
+- License: proprietary (not open source)
