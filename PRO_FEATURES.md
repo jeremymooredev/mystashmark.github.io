@@ -92,12 +92,10 @@ Automatically organize your articles with date-based folder structures (YYYY/MM)
 ### My Stash Mark Pro
 
 **$9** — One-time purchase
-**$4.99/month** — Monthly subscription (billed monthly)
-**$39/year** — Annual subscription (billed yearly, save 35%)
 
-All plans include lifetime access to Pro features and future updates.
+Pay once, with no subscription. Includes lifetime access to Pro features and future updates.
 
-**[Get Pro Now →](https://lemonsqueezy.com/checkout/your-product-url)**
+**[Get Pro Now →](https://mystashmark.com/#pro)**
 
 ### What's Included?
 
@@ -126,7 +124,7 @@ Yes! Your license key works on any device where you install the extension. You c
 
 **How long does my license last?**
 
-For one-time purchases, your license never expires. For subscriptions, you'll have access as long as your subscription is active.
+Your license never expires. Pro is a one-time purchase, not a subscription.
 
 **Can I transfer my license to someone else?**
 
@@ -142,10 +140,6 @@ No, the core feature is free. Pro features are only for advanced organization an
 
 Yes, you can deactivate your license anytime. Your existing articles remain saved—you'll just lose access to Pro features like multiple repositories.
 
-**What happens if my subscription expires?**
-
-You'll lose access to Pro features, but all your saved articles remain in your repositories. You can reactivate anytime.
-
 **Can I use Pro with both GitHub and GitLab?**
 
 Yes! Each repository can use a different Git provider. One repository can be GitHub, another can be GitLab.
@@ -154,7 +148,7 @@ Yes! Each repository can use a different Git provider. One repository can be Git
 
 **Is my data secure?**
 
-Absolutely. Your articles are stored in your own Git repositories. We never have access to your data. Your Personal Access Token is stored only in your browser, never on our servers.
+Your articles are stored in your own Git repositories. Saved article content is sent directly to the GitHub/GitLab repository you configure. Your Personal Access Token is stored in your browser and is used only for Git provider API requests. License keys are sent to Polar to activate Pro and re-check the license about once a day.
 
 **How do I backup my Pro license key?**
 
@@ -168,7 +162,7 @@ No, My Stash Mark requires an internet connection to save articles to Git. Howev
 
 **What payment methods do you accept?**
 
-We use Lemon Squeezy for payments, which accepts all major credit cards and payment methods.
+We use Polar for payments, which accepts major credit and debit cards.
 
 **Is there a free trial?**
 
@@ -176,7 +170,7 @@ We offer a 30-day money-back guarantee so you can try Pro risk-free.
 
 **I need help with my purchase.**
 
-For now, use the purchase support options provided by Lemon Squeezy. Please do not post payment or account details in public issues.
+For now, use the customer portal linked in your Polar receipt. Please do not post payment or account details in public issues.
 
 **Where can I report bugs or request features?**
 
@@ -188,7 +182,7 @@ Please report non-sensitive issues or request features in the [public support tr
 
 Unlock advanced features and take full control of your article organization.
 
-**[Purchase Pro Now →](https://lemonsqueezy.com/checkout/your-product-url)**
+**[Purchase Pro Now →](https://mystashmark.com/#pro)**
 
 Not sure? Try it risk-free with our 30-day money-back guarantee.
 
