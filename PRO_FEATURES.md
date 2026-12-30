@@ -92,10 +92,8 @@ Automatically organize your articles with date-based folder structures (YYYY/MM)
 ### My Stash Mark Pro
 
 **$9** — One-time purchase
-**$4.99/month** — Monthly subscription (billed monthly)
-**$39/year** — Annual subscription (billed yearly, save 35%)
 
-All plans include lifetime access to Pro features and future updates.
+Pay once, with no subscription. Includes lifetime access to Pro features and future updates.
 
 **[Get Pro Now →](https://mystashmark.com/#pro)**
 
@@ -126,7 +124,7 @@ Yes! Your license key works on any device where you install the extension. You c
 
 **How long does my license last?**
 
-For one-time purchases, your license never expires. For subscriptions, you'll have access as long as your subscription is active.
+Your license never expires. Pro is a one-time purchase, not a subscription.
 
 **Can I transfer my license to someone else?**
 
@@ -141,10 +139,6 @@ No, the core feature is free. Pro features are only for advanced organization an
 **Can I downgrade from Pro to Free?**
 
 Yes, you can deactivate your license anytime. Your existing articles remain saved—you'll just lose access to Pro features like multiple repositories.
-
-**What happens if my subscription expires?**
-
-You'll lose access to Pro features, but all your saved articles remain in your repositories. You can reactivate anytime.
 
 **Can I use Pro with both GitHub and GitLab?**
 
