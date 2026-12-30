@@ -197,13 +197,12 @@ The extension requires these permissions:
 - `https://api.github.com/*` - GitHub API access
 - `https://gitlab.com/*` - GitLab API access
 - `https://*.gitlab.com/*` - GitLab subdomain API access
-- `https://api.lemonsqueezy.com/*` - Pro license activation and validation
 
 ## Privacy
 
 - Your Personal Access Token is stored locally in your browser
 - Saved article content is sent directly to the GitHub/GitLab repository you configure
-- License keys are sent to Lemon Squeezy when you activate, validate, or deactivate Pro
+- License keys are sent to Polar when you activate, validate, or deactivate Pro. An active license is re-checked daily
 - The extension does not include Google Analytics or telemetry
 - All article content is extracted locally
 - Your reading list stays in your own repository
